@@ -2,7 +2,7 @@
 Héctor Villalobos
 Luis Tinoco
 
-Estudio de caso de Turbomáquinas (UNIMET, trimestre 2627-1): ciclo Rankine de 3.5 MW netos,
+Estudio de caso de Turbomáquinas (UNIMET, trimestre 2627-1): ciclo Rankine de 3.5 MW netos ,
 selección y diseño de línea media de una turbina de vapor comercial (Siemens SST-110) y
 recálculo del ciclo con la eficiencia de la turbina diseñada.
 

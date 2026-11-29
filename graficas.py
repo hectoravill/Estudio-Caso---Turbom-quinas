@@ -1,4 +1,4 @@
-"""Figuras del estudio de caso: diagramas T–s y h–s, triángulos y resultados por etapa."""
+"""Figuras del estudio de caso: diagramas T–s y h–s, triángulos y resultados por etapas."""
 import matplotlib.pyplot as plt
 import numpy as np
 from CoolProp.CoolProp import PropsSI

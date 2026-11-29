@@ -1,6 +1,6 @@
 """Diseño de línea media de una turbina axial de vapor con etapas de reacción 50 %.
 
-Ángulos medidos desde la dirección axial. Todo en SI (m/s, J/kg, m, Pa).
+Ángulos  medidos desde la dirección axial. Todo en SI (m/s, J/kg, m, Pa).
 """
 import math
 

@@ -1,4 +1,4 @@
-"""Ciclo Rankine simple con propiedades del agua calculadas con CoolProp.
+"""Ciclo Rankine  simple con propiedades del agua calculadas con CoolProp.
 
 Ecuación de estado: IAPWS-95 (backend HEOS de CoolProp, el de defecto para 'Water').
 Internamente todo está en SI: Pa, K, J/kg, J/(kg·K), kg/m³.

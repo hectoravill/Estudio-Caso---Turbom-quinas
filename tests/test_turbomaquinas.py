@@ -1,4 +1,4 @@
-"""Pruebas unitarias. Se corren con:  python -m pytest
+"""Pruebas  unitarias. Se corren con:  python -m pytest
 
 Los triángulos se prueban con un caso de valores redondos que se puede verificar a mano:
 u = 200 m/s, c_m = 150 m/s, w = 80 kJ/kg → c_θ2 = (w + u²)/(2u) = 300 m/s, c_θ3 = −100 m/s.

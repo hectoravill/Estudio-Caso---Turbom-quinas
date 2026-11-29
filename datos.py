@@ -11,7 +11,7 @@ DATOS_CICLO = {
 # Estimación preliminar de la turbina (paso 2 del enunciado, antes de seleccionarla)
 ETA_TURBINA_INICIAL = 0.82
 
-# Criterios de diseño de línea media de la turbina
+# Criterios de diseño de línea media de la  turbina
 CRITERIOS = {
     'phi': 0.50,               # coeficiente de caudal c_m/u
     'psi_max': 1.40,           # coeficiente de carga w/u² (rango aceptado 0.8–1.5)
